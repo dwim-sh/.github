@@ -14,10 +14,19 @@ no API key, no server, and nothing leaves your machine.
 
 ## Getting started
 
+Install the latest release:
+
+```console
+curl -fsSL https://dwim.sh/install.sh | sh
+```
+
+Or the latest development version:
+
 ```console
 cargo install --git https://github.com/dwim-sh/dwim
-dwim
 ```
+
+Then run `dwim` in a project directory.
 
 The model (16 GB) is downloaded on first use. `dwim "what changed in the
 last commit?"` answers one thing and exits.
